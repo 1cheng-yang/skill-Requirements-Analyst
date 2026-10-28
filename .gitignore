@@ -1,0 +1,27 @@
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 临时与备份文件
+*.tmp
+*.bak
+*.log
+*.swp
+*.swo
+*~
+.work/
+.cache/
+
+# 环境与凭据（本项目不需要，防止误提交）
+.env
+.env.*
+*.pem
+*.key
+
+# 运行时产物
+__pycache__/
+*.pyc
+node_modules/

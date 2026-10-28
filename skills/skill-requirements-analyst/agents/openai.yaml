@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Analyst"
+  short_description: "Turn vague ideas into confirmed, deliverable specs"
+  default_prompt: "Use $skill-requirements-analyst to turn my rough idea into a confirmed requirements spec."
