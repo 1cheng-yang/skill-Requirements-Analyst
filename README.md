@@ -5,6 +5,7 @@
 这是一个纯提示词技能：先分层提问（每题带选项和推荐项），再用一页「需求确认单」把共识钉死，客户回「确认」之后才产出。没有脚本、没有依赖，复制到技能目录即可用。
 
 - 技能名：`skill-requirements-analyst`（显示名 `Requirements Analyst`）
+- 版本：**v0.1.0**（首个公开版本）
 - 运行时：任何支持 `SKILL.md` + YAML frontmatter 的 agent 运行时
 - 依赖：无（纯 Markdown）
 - 许可：[MIT](LICENSE)

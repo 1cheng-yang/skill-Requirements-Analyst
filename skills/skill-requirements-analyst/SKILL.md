@@ -4,6 +4,7 @@ description: Interview a client with layered option-based questions, lock the re
 license: MIT
 metadata:
   short-description: Interview, confirm requirements, then deliver
+  version: 0.1.0
 ---
 
 # 资深需求分析师
