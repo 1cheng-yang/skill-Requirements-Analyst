@@ -1,0 +1,135 @@
+{
+  "photographerName": "陈 阳",
+  "slogan": "用光线书写沉默的诗",
+  "email": "hello@example.com",
+  "about": {
+    "portrait": "",
+    "paragraphs": [
+      "我相信每一次按下快门，都是在与转瞬即逝的光影做一场温柔的谈判。",
+      "摄影于我而言，不是记录，而是凝视——在喧嚣的城市角落、在安静的自然肌理中，寻找那些沉默却有力量的瞬间。",
+      "我偏爱低饱和的胶片质感与柔和的自然光，希望每一张照片都能像一首短诗，留给观看者缓慢呼吸的空间。"
+    ],
+    "signature": null
+  },
+  "series": [
+    {
+      "id": "portrait",
+      "title": "人像纪实",
+      "year": "2024",
+      "startYear": 2024,
+      "endYear": 2024,
+      "cover": "",
+      "description": "捕捉人物最真实的情绪流动",
+      "tags": ["人像", "纪实"],
+      "photos": []
+    },
+    {
+      "id": "street",
+      "title": "城市街拍",
+      "year": "2023–2024",
+      "startYear": 2023,
+      "endYear": 2024,
+      "cover": "",
+      "description": "城市缝隙中的光影剧场",
+      "tags": ["街拍", "城市"],
+      "photos": []
+    },
+    {
+      "id": "nature",
+      "title": "自然风光",
+      "year": "2023",
+      "startYear": 2023,
+      "endYear": 2023,
+      "cover": "",
+      "description": "山川湖海间的呼吸",
+      "tags": ["风光", "自然"],
+      "photos": []
+    },
+    {
+      "id": "still",
+      "title": "静物光影",
+      "year": "2024",
+      "startYear": 2024,
+      "endYear": 2024,
+      "cover": "",
+      "description": "日常物件的诗意变形",
+      "tags": ["静物", "光影"],
+      "photos": []
+    },
+    {
+      "id": "film",
+      "title": "情绪胶片",
+      "year": "2022–2024",
+      "startYear": 2022,
+      "endYear": 2024,
+      "cover": "",
+      "description": "胶片颗粒里的情绪存档",
+      "tags": ["胶片", "情绪"],
+      "photos": []
+    },
+    {
+      "id": "custom",
+      "title": "定制写真项目",
+      "year": "2024",
+      "startYear": 2024,
+      "endYear": 2024,
+      "cover": "",
+      "description": "为特定场景与人物定制的影像叙事",
+      "tags": ["定制", "写真"],
+      "photos": []
+    },
+    {
+      "id": "anime",
+      "title": "动漫",
+      "year": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "cover": "/gallery/anime/cover.webp",
+      "description": "动漫风格角色作品",
+      "tags": ["动漫", "角色"],
+      "photos": [
+        { "id": "a-01", "src": "/gallery/anime/01.webp", "title": "秋日街头" },
+        { "id": "a-02", "src": "/gallery/anime/02.webp", "title": "星空铃音" },
+        { "id": "a-03", "src": "/gallery/anime/03.webp", "title": "暖光侧影" },
+        { "id": "a-04", "src": "/gallery/anime/04.webp", "title": "星夜微光" },
+        { "id": "a-05", "src": "/gallery/anime/05.webp", "title": "秋日溪畔" },
+        { "id": "a-06", "src": "/gallery/anime/06.webp", "title": "柔光回眸" },
+        { "id": "a-07", "src": "/gallery/anime/07.webp", "title": "云海仙山" },
+        { "id": "a-08", "src": "/gallery/anime/08.webp", "title": "云海仙山 II" }
+      ]
+    },
+    {
+      "id": "finished",
+      "title": "成品库作品",
+      "year": "2026",
+      "startYear": 2026,
+      "endYear": 2026,
+      "cover": "/gallery/finished/cover.webp",
+      "description": "成品库中的海报、插画与拼贴作品",
+      "tags": ["海报", "插画", "拼贴"],
+      "photos": [
+        { "id": "fin-01", "src": "/gallery/finished/01.webp", "title": "image" },
+        { "id": "fin-02", "src": "/gallery/finished/02.webp", "title": "mulin_tear_poster_02" },
+        { "id": "fin-03", "src": "/gallery/finished/03.webp", "title": "仰拍树冠撕纸拼贴海报_优化版" },
+        { "id": "fin-04", "src": "/gallery/finished/04.webp", "title": "城市黄昏听晚安童书插画_成品" },
+        { "id": "fin-05", "src": "/gallery/finished/05.webp", "title": "城市黄昏灯笼童书插画_成品" },
+        { "id": "fin-06", "src": "/gallery/finished/06.webp", "title": "夕阳童书拼贴_融合版" },
+        { "id": "fin-07", "src": "/gallery/finished/07.webp", "title": "山林湖泊童书拼贴_冷调版" },
+        { "id": "fin-08", "src": "/gallery/finished/08.webp", "title": "山林湖泊童书拼贴_狂草版" },
+        { "id": "fin-09", "src": "/gallery/finished/09.webp", "title": "山林湖泊童书拼贴_融合版" },
+        { "id": "fin-10", "src": "/gallery/finished/10.webp", "title": "日落山林实验海报_成品" },
+        { "id": "fin-11", "src": "/gallery/finished/11.webp", "title": "日落山林童书插画_成品" },
+        { "id": "fin-12", "src": "/gallery/finished/12.webp", "title": "暮帆重做A" },
+        { "id": "fin-13", "src": "/gallery/finished/13.webp", "title": "松林撕纸拼贴_听松版" },
+        { "id": "fin-14", "src": "/gallery/finished/14.webp", "title": "松林童书拼贴_融合版" },
+        { "id": "fin-15", "src": "/gallery/finished/15.webp", "title": "棕榈日落童书插画_成品" },
+        { "id": "fin-16", "src": "/gallery/finished/16.webp", "title": "立体镂空五角星_成品" },
+        { "id": "fin-17", "src": "/gallery/finished/17.webp", "title": "花林撕纸拼贴海报_成品" },
+        { "id": "fin-18", "src": "/gallery/finished/18.webp", "title": "花林撕纸拼贴海报_艺术字版" },
+        { "id": "fin-19", "src": "/gallery/finished/19.webp", "title": "螺旋塔海报_无小景版" },
+        { "id": "fin-20", "src": "/gallery/finished/20.webp", "title": "螺旋塔滑梯童书插画_成品" },
+        { "id": "fin-21", "src": "/gallery/finished/21.webp", "title": "螺旋塔童书插画_成品" }
+      ]
+    }
+  ]
+}
